@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "BpWQoyo26K9KJKpeCs8uKtyk3xGD1RD+oKwMgOmYjCk=",
+  "Source": "dotnet-skill-test",
+  "BasePath": "_content/dotnet-skill-test",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
